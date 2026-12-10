@@ -547,25 +547,6 @@
     <span class="label label-primary">ANCS '11</span> Jiachen Chen, Mayutan Arumaithurai, <strong>Lei Jiao</strong>, Xiaoming Fu, K. K. Ramakrishnan, "COPSS: An Efficient Content Oriented Publish/Subscribe System", ACM/IEEE 7th Symposium on Architectures for Networking and Communications Systems, October 2011. <a href="../papers/ancs11.pdf">[PDF]</a>
     </li>
     </ol>
-
-	<h4 id="papers_in_Chinese_head" style="display: none;">Papers in Chinese</h4>
-	<ol id="papers_in_Chinese" class="fa-ul" reversed style="display: none;">
-	<li itemscope itemtype="//schema.org/CreativeWork">
-    Yining Zhang, <strong>Lei Jiao</strong>, Konglin Zhu, Yebo Feng, Lin Zhang, Jiahua Xu, "Blockchain-Coordinated Model Control and Trading Optimization for Carbon-Neutral Edge Inference", Journal of Computer Research and Development, <i>accepted</i>, June 2026.
-    </li>
-
-	<!-- <li itemscope itemtype="//schema.org/CreativeWork">
-    <strong>Lei Jiao</strong>, Yanyuan Zhang, "Research on Redundant Array of Flash Memory Chips Based on the Journaling Translation Layer", Journal of Computer Research and Development, 46(z2):108-113, 2009.
-    </li> -->
-		
-	<li itemscope itemtype="//schema.org/CreativeWork">
-    <strong>Lei Jiao</strong>, Yanyuan Zhang, "Design and Implementation of Fast Mount Mechanism for Flash File System", Computer Engineering, 34(18):278-280, September 2008.
-    </li>
-
-	<li itemscope itemtype="//schema.org/CreativeWork">
-    Yanyuan Zhang, <strong>Lei Jiao</strong>, "Data Recovery Mechanism for Flash File System", Computer Engineering, 34(14):283-285, July 2008.
-    </li>
-	</ol>
 		
     </div>
     
@@ -659,15 +640,13 @@
     </div><!-- /.container -->
     
     
-	<!-- Scripts not optimized. Written in June 2022; Updated in August 2026. All rights reserved. By Lei Jiao.-->
+	<!-- Scripts not optimized. Written in June 2022. All rights reserved. By Lei Jiao.-->
 	<script type="text/javascript">
 	var papersByType = false;
 	var papersByTopic = false;
 	
 	var searchStatus = false;
 	var perYearView = false;
-
-	setPaperListStartNumber();
 	
 	$("a[href='#papers_by_year']").on('shown.bs.tab', function () {
 	document.getElementById("switchListViewIcon").style.display = "";
@@ -763,18 +742,10 @@
   		searchStatus = true;
 
 		document.getElementById('papers').removeAttribute('start');
-
-		document.getElementById('papers_in_Chinese')?.style.setProperty('display', 'none');
-		document.getElementById('papers_in_Chinese_head')?.style.setProperty('display', 'none');
 	});
 	
 	$('#searchbtns').on('hidden.bs.collapse', function () {
   		quitSearch();
-
-		document.getElementById('papers_in_Chinese')?.style.setProperty('display', '');
-		document.getElementById('papers_in_Chinese_head')?.style.setProperty('display', '');
-
-		setPaperListStartNumber();
 	});
 
 	function quitSearch() {
@@ -1150,13 +1121,6 @@
 	
 	// Invoke "setStatistics();" if needed
 	function setStatsAndMakeBubbleDisappearTimeOut() { setTimeout(function(){ makeBubbleDisappear(); }, 1000); }
-
-	function setPaperListStartNumber () {
-		const list1 = document.getElementById('papers');
-  		const list2 = document.getElementById('papers_in_Chinese');	// This list may not exist at all.
-  		const totalItems = list1.children.length + (list2 ? list2.children.length : 0);
-  		list1.setAttribute('start', totalItems);
-	}
 	</script>
 
 
