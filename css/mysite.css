@@ -13,11 +13,13 @@
 }
 
 html {
+  font-size: 16px;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   font-family: var(--font-serif);
+  font-size: 1rem;
   line-height: 1.75;
   color: var(--ink);
   background: var(--paper);
@@ -89,7 +91,7 @@ blockquote p::after {
 blockquote footer,
 blockquote small,
 blockquote .small {
-  font-size: 0.92rem;
+  font-size: 0.95rem;
   color: var(--ink-faint);
 }
 
@@ -98,7 +100,7 @@ blockquote .small {
   text-decoration: none;
 }
 
-/* Navigation bar */
+/* Navigation bar — matched to body/publication list font size (1rem) */
 .navbar-default {
   background-color: var(--paper-light);
   border-color: var(--border);
@@ -108,12 +110,12 @@ blockquote .small {
 .navbar-default .navbar-nav > li > a,
 .navbar-default .navbar-nav .open .dropdown-menu > li > a {
   font-family: var(--font-serif);
+  font-size: 1rem;
   color: var(--ink-soft);
 }
 
 .navbar-default .navbar-brand {
   color: var(--ink);
-  font-size: 1.05rem;
   font-weight: 700;
 }
 
@@ -126,7 +128,6 @@ blockquote .small {
 }
 
 .navbar-default .navbar-nav > li > a {
-  font-size: 1rem;
   letter-spacing: 0.02em;
 }
 
@@ -140,10 +141,6 @@ blockquote .small {
 .navbar-default .navbar-nav .open .dropdown-menu {
   background-color: var(--paper-light);
   border-color: var(--border);
-}
-
-.navbar-default .navbar-nav .open .dropdown-menu > li > a {
-  font-size: 0.95rem;
 }
 
 .navbar-default .navbar-nav .open .dropdown-menu > li > a:hover,
@@ -171,17 +168,17 @@ blockquote .small {
 
 @media (min-width: 768px) {
   .navbar {
-    min-height: 44px;
+    min-height: 46px;
   }
 
   .navbar-brand {
-    padding: 11px 20px 11px 15px;
-    height: 44px;
+    padding: 12px 20px 12px 15px;
+    height: 46px;
   }
 
   .navbar-nav > li > a {
-    padding-top: 11px;
-    padding-bottom: 11px;
+    padding-top: 12px;
+    padding-bottom: 12px;
   }
 }
 
@@ -192,14 +189,15 @@ blockquote .small {
   }
 
   .navbar-default .navbar-brand {
-    font-size: 0.94rem;
-    padding-right: 12px;
+    font-size: 0.95rem;
+    padding-right: 10px;
   }
 
   .navbar-default .navbar-nav > li > a {
-    font-size: 0.9rem;
-    padding-left: 7px;
-    padding-right: 7px;
+    font-size: 0.95rem;
+    padding-left: 6px;
+    padding-right: 6px;
+    letter-spacing: 0;
     white-space: nowrap;
   }
 }
@@ -378,7 +376,7 @@ blockquote .small {
   bottom: 115%;
   left: 50%;
   margin-left: -24px;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
 }
 
 .bubble .bubbletext::after {
@@ -451,7 +449,6 @@ blockquote .small {
 
   blockquote {
     padding: 0.55rem 0.8rem;
-    font-size: 0.95rem;
   }
 }
 
