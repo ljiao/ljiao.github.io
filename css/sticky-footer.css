@@ -1,11 +1,11 @@
-/* Sticky footer styles matched to landing page */
+/* Sticky footer styles matched to landing page & body text size (1rem) */
 html {
   position: relative;
   min-height: 100%;
 }
 
 body {
-  margin-bottom: calc(3.75rem + env(safe-area-inset-bottom, 0px));
+  margin-bottom: calc(3.85rem + env(safe-area-inset-bottom, 0px));
 }
 
 .footer {
@@ -15,25 +15,29 @@ body {
   left: 0;
   z-index: 10;
   width: 100%;
-  min-height: 2.75rem;
+  min-height: 2.85rem;
   padding: 0.3rem env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
   background-color: var(--paper-light, #f7f0de);
   border-top: 1px solid var(--border, #d4c5a8);
   color: var(--ink-faint, #5a5f6e);
   font-family: var(--font-serif, "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif);
-  font-size: 0.96rem;
+  font-size: 1rem;
 }
 
-.container .footer-text {
-  margin: 0.55rem 0;
+.footer .footer-text,
+.footer p {
+  font-size: 1rem;
+  margin: 0.5rem 0;
 }
 
 @media (max-width: 575.98px) {
   body {
-    margin-bottom: calc(4rem + env(safe-area-inset-bottom, 0px));
+    margin-bottom: calc(4.25rem + env(safe-area-inset-bottom, 0px));
   }
 
-  .footer {
-    font-size: 0.9rem;
+  .footer,
+  .footer .footer-text,
+  .footer p {
+    font-size: 0.95rem;
   }
 }
