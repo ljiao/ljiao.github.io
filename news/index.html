@@ -178,31 +178,17 @@
            
     </div><!-- /.container -->
 
-	<script type="text/javascript">
-	var index = 0, speed = 100;
-	var txtCourses = "Courses";
-	var txtDescriptions = "Course Descriptions";
-
-	function showTexts() {
-  		if (index >= txtCourses.length && index >= txtDescriptions.length)
-  			return;
-  
-  		if (index < txtCourses.length)
-			document.getElementById("courses").innerText += txtCourses.charAt(index)
-	
-  		if (index < txtDescriptions.length)
-    		document.getElementById("descriptions").innerHTML += txtDescriptions.charAt(index);
-
-  		index++;
-  		setTimeout(showTexts, speed);
-	}
-	</script>
-	
-	<footer class="footer">
-    <div class="container">
-    	<p class="footer-text">Last updated on January 8, 2024.</p>
-    </div>
-    </footer>
+	<script>
+	// For the "News" section: "More..." vs. "Less..."
+	$(document).ready(function(){
+  		$("#collapsed_news").on("hidden.bs.collapse", function(){
+    		$("#expand_link").html('More news...');
+  		});
+  		$("#collapsed_news").on("shown.bs.collapse", function(){
+ 			$("#expand_link").html('Less news...');
+ 		 });
+	});
+    </script>
     
     <!-- 
         <script>
