@@ -113,7 +113,7 @@ blockquote .small {
 
 .navbar-default .navbar-brand {
   color: var(--ink);
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   font-weight: 700;
 }
 
@@ -126,7 +126,7 @@ blockquote .small {
 }
 
 .navbar-default .navbar-nav > li > a {
-  font-size: 0.9rem;
+  font-size: 1rem;
   letter-spacing: 0.02em;
 }
 
@@ -140,6 +140,10 @@ blockquote .small {
 .navbar-default .navbar-nav .open .dropdown-menu {
   background-color: var(--paper-light);
   border-color: var(--border);
+}
+
+.navbar-default .navbar-nav .open .dropdown-menu > li > a {
+  font-size: 0.95rem;
 }
 
 .navbar-default .navbar-nav .open .dropdown-menu > li > a:hover,
@@ -167,17 +171,17 @@ blockquote .small {
 
 @media (min-width: 768px) {
   .navbar {
-    min-height: 42px;
+    min-height: 44px;
   }
 
   .navbar-brand {
-    padding: 10px 20px 10px 15px;
-    height: 42px;
+    padding: 11px 20px 11px 15px;
+    height: 44px;
   }
 
   .navbar-nav > li > a {
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-top: 11px;
+    padding-bottom: 11px;
   }
 }
 
@@ -188,16 +192,44 @@ blockquote .small {
   }
 
   .navbar-default .navbar-brand {
-    font-size: 0.85rem;
+    font-size: 0.94rem;
     padding-right: 12px;
   }
 
   .navbar-default .navbar-nav > li > a {
-    font-size: 0.82rem;
-    padding-left: 6px;
-    padding-right: 6px;
+    font-size: 0.9rem;
+    padding-left: 7px;
+    padding-right: 7px;
     white-space: nowrap;
   }
+}
+
+/* Research publication tabs */
+.nav-tabs {
+  border-bottom-color: var(--border);
+}
+
+.nav-tabs > li > a {
+  color: var(--ink-soft);
+  background-color: rgba(122, 31, 43, 0.035);
+  border: 1px solid transparent;
+  border-radius: 0;
+}
+
+.nav-tabs > li > a:hover,
+.nav-tabs > li > a:focus-visible {
+  color: var(--oxblood);
+  background-color: rgba(122, 31, 43, 0.08);
+  border-color: var(--border) var(--border) transparent;
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus-visible {
+  color: var(--oxblood);
+  background-color: var(--paper-light);
+  border-color: var(--border) var(--border) transparent;
+  font-weight: 700;
 }
 
 /* Labels, badges & buttons */
@@ -346,7 +378,7 @@ blockquote .small {
   bottom: 115%;
   left: 50%;
   margin-left: -24px;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
 }
 
 .bubble .bubbletext::after {
