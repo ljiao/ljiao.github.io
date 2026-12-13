@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
+
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Lei Jiao · AI + Systems + Math</title>
 
@@ -96,7 +96,7 @@
     }
 
     .eyebrow {
-      transition-delay: .1s;
+      transition-delay: 0s;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -213,7 +213,7 @@
 
     .nav-link {
       position: relative;
-      font-size: .92rem;
+      font-size: 1rem;
       font-weight: 400;
       letter-spacing: .03em;
       text-decoration: none;
@@ -223,15 +223,9 @@
         opacity .8s cubic-bezier(.22, .61, .36, 1),
         transform .8s cubic-bezier(.22, .61, .36, 1),
         color .25s ease;
+      transition-delay: 0s, 0s, 0s;
       transform: translateY(18px);
     }
-
-    .nav-link:nth-child(1) { transition-delay: 1.85s, 1.85s, 0s; }
-    .nav-link:nth-child(2) { transition-delay: 1.95s, 1.95s, 0s; }
-    .nav-link:nth-child(3) { transition-delay: 2.05s, 2.05s, 0s; }
-    .nav-link:nth-child(4) { transition-delay: 2.15s, 2.15s, 0s; }
-    .nav-link:nth-child(5) { transition-delay: 2.25s, 2.25s, 0s; }
-    .nav-link:nth-child(6) { transition-delay: 2.35s, 2.35s, 0s; }
 
     .nav-link::after {
       content: "";
@@ -340,7 +334,7 @@
       }
 
       .nav-link {
-        font-size: .85rem;
+        font-size: .95rem;
         padding: .5rem .6rem;
         min-height: 44px;
         display: inline-flex;
@@ -369,7 +363,7 @@
 
     @media (min-width: 768px) and (max-width: 991px) {
       .nav-link {
-        font-size: .82rem;
+        font-size: .95rem;
         padding: .5rem .5rem;
       }
 
@@ -457,22 +451,20 @@
     </p>
 
     <nav class="nav-grid" aria-label="Site sections">
-      <a class="nav-link" href="news/">News</a>
-      <a class="nav-link" href="research/">Research</a>
-      <a class="nav-link" href="teaching/">Teaching</a>
-      <a class="nav-link" href="services/">Services</a>
-      <a class="nav-link" href="outreach/">Outreach</a>
-      <a class="nav-link" href="about/">About</a>
+      <a class="nav-link" href="https://ljiao.github.io/news/">News</a>
+      <a class="nav-link" href="https://ljiao.github.io/research/">Research</a>
+      <a class="nav-link" href="https://ljiao.github.io/teaching/">Teaching</a>
+      <a class="nav-link" href="https://ljiao.github.io/services/">Services</a>
+      <a class="nav-link" href="https://ljiao.github.io/outreach/">Outreach</a>
+      <a class="nav-link" href="https://ljiao.github.io/about/">About</a>
     </nav>
 
     <div class="meta" role="group" aria-label="Contact and profiles">
       <a href="mailto:ljiao2@uoregon.edu">Email</a>
       <span class="sep" aria-hidden="true"></span>
-      <a href="https://scholar.google.com/citations?user=DF7pD7AAAAAJ"
-         target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://scholar.google.com/citations?user=DF7pD7AAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
       <span class="sep" aria-hidden="true"></span>
-      <a href="https://orcid.org/0000-0002-3964-3172"
-         target="_blank" rel="noopener">ORCID</a>
+      <a href="https://orcid.org/0000-0002-3964-3172" target="_blank" rel="noopener">ORCID</a>
     </div>
   </main>
 
@@ -491,5 +483,5 @@
       }
     })();
   </script>
-</body>
-</html>
+
+</body></html>
