@@ -137,34 +137,34 @@
     	</div>
     </h3>
 
-	<div class="row">
- 	<div class="col-xs-12 col-md-12">
-    <p class="v-inline-strip" aria-label="Highlighted publication venues: journals followed by conferences">
-      <span class="v-inline-item">ToN (10)</span>
-      <span class="v-inline-item">TMC (7)</span>
-      <span class="v-inline-item">TPDS (7)</span>
-      <span class="v-inline-item">TSC (5)</span>
-      <span class="v-inline-item">JSAC (5)</span>
-      <span class="v-inline-item">TDSC (1)</span> 
-      <span class="v-inline-item">TCC (2)</span>
-      <span class="v-inline-item">COMNET (7)</span>
-      <span class="v-inline-item">TWC (1)</span>
-      <span class="v-inline-item">TITS (1)</span>
-      <span class="v-inline-item">INFOCOM (11)</span>
-      <span class="v-inline-item">ICDCS (5)</span>
-      <span class="v-inline-item">MOBIHOC (3)</span>
-      <span class="v-inline-item">SECON (7)</span>
-      <span class="v-inline-item">IWQoS (3)</span>
-      <span class="v-inline-item">ICPP (2)</span>
-      <span class="v-inline-item">Middleware (2)</span>
-      <span class="v-inline-item">ICNP (1)</span>
-      <span class="v-inline-item">IPDPS (1)</span>
-      <span class="v-inline-item">ICWS (1)</span>
-      <span class="v-inline-item">IPSN (1)</span>
-      <span class="v-inline-item">Others (17)</span>
-    </p>
-  	</div>
-	</div>
+<div class="row">
+  <div class="col-xs-12 col-md-12">
+    <div class="v-inline-strip" role="region" aria-label="Highlights">
+      <span class="v-inline-item">ToN: 10</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">TMC: 7</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">TPDS: 7</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">TSC: 5</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">JSAC: 5</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">TDSC: 1</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">TCC: 2</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">TWC: 1</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">TITS: 1</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">COMNET: 7</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">INFOCOM: 11</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">MOBIHOC: 3</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">ICDCS: 5</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">SECON: 7</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">IWQoS: 5</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">ICNP: 1</span><span class="v-sep" aria-hidden="true">|</span>
+      <span class="v-inline-item">ICPP: 2</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">IPDPS: 1</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">ICWS: 1</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">Middleware: 2</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">IPSN: 1</span><span class="v-sep" aria-hidden="true">|</span>
+	  <span class="v-inline-item">Others: 17</span>
+    </div>
+  </div>
+</div>
 
 <style>
   .v-inline-strip {
@@ -172,8 +172,8 @@
     display: flex;
     -webkit-flex-wrap: wrap;
     flex-wrap: wrap;
-    -webkit-align-items: center;
-    align-items: center;
+    -webkit-align-items: baseline;
+    align-items: baseline;
     margin: 8px 0 14px;
     padding: 0;
     font-weight: normal;
@@ -181,21 +181,17 @@
   }
 
   .v-inline-item {
-    display: -webkit-inline-flex;
-    display: inline-flex;
-    -webkit-align-items: baseline;
-    align-items: baseline;
     white-space: nowrap;
   }
 
-  .v-inline-item + .v-inline-item::before {
-    content: "|";
+  .v-sep {
     margin: 0 8px;
     color: var(--border);
+    white-space: nowrap;
   }
 
   @media (max-width: 575.98px) {
-    .v-inline-item + .v-inline-item::before {
+    .v-sep {
       margin: 0 6px;
     }
   }
